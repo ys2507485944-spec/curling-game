@@ -1,3 +1,9 @@
+![make.fun](https://make.fun/badge/best-curling-game-20261228-2125.svg)
+![rank](https://make.fun/badge/best-curling-game-20261228-2125/ys2507485944-spec/curling-game/rank.svg)
+![reward](https://make.fun/badge/best-curling-game-20261228-2125/ys2507485944-spec/curling-game/reward.svg)
+
+Entered in [Make the best curling game](https://make.fun/bounty/best-curling-game-20261228-2125) on make.fun.
+
 # Curling — a tiny ice game 🥌
 
 A single-file HTML5 curling game. No dependencies, no build step — open `index.html` in any modern browser (mobile-friendly) and play.
